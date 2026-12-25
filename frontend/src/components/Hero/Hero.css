@@ -1,0 +1,59 @@
+.hero{
+    position:relative;
+    height:760px;
+    background-image:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600");
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(8,17,31,.55);
+}
+
+.hero-content{
+    position:relative;
+    z-index:10;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.hero h1{
+    font-size:68px;
+    font-weight:700;
+}
+
+.hero p{
+    margin-top:15px;
+    color:var(--text-secondary);
+    font-size:22px;
+}
+
+.hero-search{
+    margin-top:50px;
+    background:white;
+    display:flex;
+    border-radius:18px;
+    overflow:hidden;
+    width:700px;
+}
+
+.hero-search input{
+    flex:1;
+    border:none;
+    padding:22px;
+    font-size:18px;
+    outline:none;
+}
+
+.hero-search button{
+    border:none;
+    width:170px;
+    background:var(--primary);
+    color:white;
+    font-size:18px;
+}

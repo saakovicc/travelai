@@ -1,0 +1,12 @@
+:root{
+    --background:#08111f;
+    --surface:#111c2d;
+    --card:#17263b;
+    --primary:#7C5CFC;
+    --primary-hover:#6946F6;
+    --text:#FFFFFF;
+    --text-secondary:#B6C2DA;
+    --border:#27354D;
+    --shadow:0 12px 30px rgba(0,0,0,.35);
+    --radius:18px;
+}

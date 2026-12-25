@@ -1,0 +1,391 @@
+📘 TravelAI Development Bible
+
+---
+
+## 1. Vision
+
+### Шта правимо?
+
+TravelAI је AI веб апликација која разговара са корисником и на основу разговора организује цело путовање.
+
+Систем:
+
+✔ анализира жеље
+
+✔ предлаже дестинацију
+
+✔ проналази хотеле
+
+✔ предлаже активности
+
+✔ прави план
+
+✔ процењује буџет
+
+✔ генерише PDF
+
+---
+
+## 2. Goal
+
+Не правимо:
+
+Booking
+
+Expedia
+
+Google Travel
+
+Правимо:
+
+**AI Personal Travel Assistant**
+
+---
+
+## 3. Philosophy
+
+Најважније правило.
+
+AI је главни.
+
+Не хотели.
+
+Не летови.
+
+Не мапе.
+
+Све служи AI-ју.
+
+---
+
+## 4. Main modules
+
+Имамо пет модула.
+
+### Module 1
+
+Authentication
+
+---
+
+### Module 2
+
+AI Assistant
+
+---
+
+### Module 3
+
+Trip Planner
+
+---
+
+### Module 4
+
+Explore
+
+---
+
+### Module 5
+
+Profile
+
+---
+
+## 5. User Flow
+
+Ово је најбитнији део.
+
+```text
+Home
+
+↓
+
+AI Conversation
+
+↓
+
+AI Analysis
+
+↓
+
+Destination Recommendation
+
+↓
+
+Trip Generation
+
+↓
+
+Hotels
+
+↓
+
+Activities
+
+↓
+
+Budget
+
+↓
+
+PDF
+
+↓
+
+Save Trip
+```
+
+Ово је цео животни циклус једног путовања.
+
+---
+
+## 6. Architecture
+
+```text
+React
+
+↓
+
+FastAPI
+
+↓
+
+Services
+
+↓
+
+AI Engine
+
+↓
+
+External APIs
+
+↓
+
+PostgreSQL
+```
+
+---
+
+## 7. Backend Structure
+
+```text
+backend/
+
+app/
+
+api/
+
+models/
+
+schemas/
+
+services/
+
+database/
+
+auth/
+
+ai/
+
+utils/
+
+main.py
+```
+
+---
+
+## 8. Frontend
+
+```text
+frontend/
+
+components/
+
+pages/
+
+layouts/
+
+hooks/
+
+services/
+
+styles/
+```
+
+---
+
+## 9. Database
+
+За сада само планирамо.
+
+Табеле.
+
+Users
+
+Trips
+
+Messages
+
+Destinations
+
+Hotels
+
+Activities
+
+Weather
+
+SavedTrips
+
+Preferences
+
+---
+
+## 10. AI Flow
+
+Ово је мени најзанимљивије.
+
+AI не одговара одмах.
+
+Прво анализира.
+
+Рецимо.
+
+Корисник напише.
+
+> Имамо 900€, путујемо нас двоје.
+
+AI:
+
+издваја
+
+Budget
+
+900
+
+Travelers
+
+2
+
+Days
+
+?
+
+Transport
+
+?
+
+Country
+
+?
+
+Interest
+
+?
+
+Ако нешто недостаје.
+
+Пита.
+
+Ако има све.
+
+Прави препоруку.
+
+---
+
+## 11. Project Rules
+
+Ово ће бити наша правила.
+
+✅ Код мора бити читљив.
+
+✅ Не радимо "брза решења".
+
+✅ Свака функција има своју сврху.
+
+✅ Сваки commit има смислено име.
+
+✅ Све документујемо.
+
+---
+
+## 12. Roadmap
+
+### Phase 1
+
+Planning
+
+⬅️ сада смо овде
+
+---
+
+### Phase 2
+
+Design
+
+---
+
+### Phase 3
+
+Database
+
+---
+
+### Phase 4
+
+Backend
+
+---
+
+### Phase 5
+
+AI
+
+---
+
+### Phase 6
+
+Frontend
+
+---
+
+### Phase 7
+
+Testing
+
+---
+
+### Phase 8
+
+Deployment
+
+---
+
+# А сада нешто што бих стварно волео да урадимо
+
+Мислим да овај пројекат заслужује да га водимо као прави тим, а не као "један фолдер са кодом". Предлажем да направимо репозиторијум овако:
+
+```text
+TravelAI/
+│
+├── docs/
+│   ├── Development_Bible.md
+│   ├── API_Documentation.md
+│   ├── Database_Design.md
+│   ├── AI_Workflow.md
+│   ├── UI_UX_Guide.md
+│   └── Roadmap.md
+│
+├── backend/
+│
+├── frontend/
+│
+├── database/
+│
+├── assets/
+│
+└── README.md
+```
+
+То значи да ће сва документација бити одвојена од кода. Када за шест месеци погледаш пројекат или га покажеш некоме, неће видети само да апликација ради, већ и да знаш како се један озбиљан софтверски пројекат планира, документује и развија.
